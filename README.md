@@ -9,10 +9,10 @@ This is my submission for the **Technical Frontend Customer Support Screening Ta
 - Responsive and pixel-perfect design based on provided Figma.
 
 ### 🚀 Live Demo
-🔗 [View Live Site](https://PradeepVerma249403.github.io/buyonegetone/)
+https://vermaryn.github.io/BuyOneGetOne/
 
 ### 💻 Code Repository
-📁 [GitHub Repo](https://github.com/PradeepVerma249403/buyonegetone)
+
 
 ### 🛠️ Tech Stack
 - HTML5
